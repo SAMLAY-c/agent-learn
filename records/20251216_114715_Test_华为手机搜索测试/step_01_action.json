@@ -1,0 +1,9 @@
+{
+  "timestamp": "2025-12-16T11:47:15.010574",
+  "step": 1,
+  "type": "action",
+  "content": {
+    "tool": "Search",
+    "query": "华为最新手机"
+  }
+}

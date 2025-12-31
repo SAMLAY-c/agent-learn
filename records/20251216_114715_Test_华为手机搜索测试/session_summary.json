@@ -1,0 +1,11 @@
+{
+  "session_start": "2025-12-16T11:47:15.010727",
+  "session_end": "2025-12-16T11:47:15.010728",
+  "agent_type": "Test",
+  "task": "华为手机搜索测试",
+  "total_steps": 3,
+  "success": true,
+  "final_result": "华为Mate 70系列是最新手机",
+  "tools_used": [],
+  "duration_minutes": 0
+}

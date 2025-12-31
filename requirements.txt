@@ -1,0 +1,11 @@
+# OpenAI 兼容库
+openai>=1.0.0
+
+# 环境变量管理
+python-dotenv>=0.19.0
+
+# 网络搜索 (可选，如果需要真实搜索功能)
+# google-search-results>=2.4.0
+
+# 类型提示支持
+typing-extensions>=4.0.0

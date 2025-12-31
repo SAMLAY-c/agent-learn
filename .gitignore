@@ -1,0 +1,71 @@
+# 环境变量配置
+.env
+
+# Python 虚拟环境
+agent_env/
+venv/
+env/
+ENV/
+
+# 编译文件
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 分发 / 打包
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+*.manifest
+*.spec
+
+# 单元测试 / 覆盖率
+htmlcov/
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# 记录文件夹 (保留结构，但内容可选)
+# records/
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+*.bak
+tool_executor_broken.py
